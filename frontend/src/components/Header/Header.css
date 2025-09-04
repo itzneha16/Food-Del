@@ -1,0 +1,99 @@
+.header {
+    height: 34vw;
+    margin: 30px auto;
+    background: url('/header_img.png') no-repeat center;
+    background-size: cover;   /* ✅ better for responsiveness */
+    position: relative;
+    border-radius: 15px;      /* optional: makes it look cleaner */
+    overflow: hidden;
+}
+
+.header-contents {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.5vw;
+    max-width: 50%;
+    bottom: 10%;
+    left: 6vw;
+    animation: fadeIn 1s ease-in-out;
+}
+
+.header-contents h2 {
+    font-weight: 600;
+    color: white;
+    font-size: max(4vw, 22px);
+    line-height: 1.2;
+}
+
+.header-contents p {
+    color: white;
+    font-size: max(1.2vw, 14px);
+    line-height: 1.5;
+}
+
+.header-contents button {
+    border: none;
+    color: #747474;
+    font-weight: 500;
+    padding: 1vw 2.3vw;
+    background-color: white;
+    font-size: max(1vw, 13px);
+    border-radius: 50px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.header-contents button:hover {
+    background: #f0f0f0;
+}
+
+/* 📱 Tablet screens */
+@media (max-width: 1050px) {
+    .header {
+        height: 45vw;
+    }
+    .header-contents {
+        max-width: 55%;
+    }
+}
+
+/* 📱 Small tablets & mobile */
+@media (max-width: 750px) {
+    .header {
+        height: 60vw;
+    }
+    .header-contents {
+        max-width: 70%;
+    }
+    .header-contents p {
+        display: none; /* ✅ hides text for mobile readability */
+    }
+    .header-contents h2 {
+        font-size: max(6vw, 20px);
+    }
+    .header-contents button {
+        padding: 2vw 5vw;
+        font-size: max(3vw, 14px);
+    }
+}
+
+/* 📱 Very small devices */
+@media (max-width: 480px) {
+    .header {
+        height: 70vw;
+    }
+    .header-contents {
+        left: 4vw;
+        bottom: 8%;
+        max-width: 80%;
+    }
+    .header-contents h2 {
+        font-size: max(7vw, 18px);
+    }
+    .header-contents button {
+        padding: 3vw 6vw;
+        font-size: 14px;
+    }
+}
